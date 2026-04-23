@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+@variant dark (&:where(.dark, .dark *));
+
+* {
+  font-family: 'League Spartan', sans-serif;
+  box-sizing: border-box;
+}
+
+/* Cursor pointer on all interactive elements */
+button, a, select, label[for], [role="button"] {
+  cursor: pointer;
+}
+
+/* Thin scrollbar */
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #DFE3FA; border-radius: 2px; }
+.dark ::-webkit-scrollbar-thumb { background: #252945; }
+
+/* Remove number input spinners */
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button { -webkit-appearance: none; appearance: none; margin: 0; }
+input[type="number"] { -moz-appearance: textfield; appearance: textfield; }
+
+/* Fix select in dark mode */
+.dark select { color-scheme: dark; }
+
+/* Visible scrollbar matching design */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #DFE3FA;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb {
+  background: #7C5DFA;
+  border-radius: 4px;
+}
+.dark ::-webkit-scrollbar-track {
+  background: #252945;
+}
+.dark ::-webkit-scrollbar-thumb {
+  background: #7C5DFA;
+}

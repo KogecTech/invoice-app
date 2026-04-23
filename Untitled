@@ -1,0 +1,23 @@
+# Invoice App
+
+A responsive invoice management app built with React, TypeScript, Vite, and Tailwind CSS (v4).  
+It supports invoice listing, filtering, detail view, create/edit flows, dark mode, and local persistence.
+
+## Tech Stack
+
+- React 19
+- TypeScript
+- Vite
+- React Router
+- Tailwind CSS v4
+- ESLint
+
+## Setup Instructions
+
+### 1) Prerequisites
+- Node.js 20+ (recommended)
+- npm 10+ (or equivalent package manager)
+
+### 2) Install dependencies
+```bash
+npm install
