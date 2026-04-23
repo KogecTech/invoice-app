@@ -10,38 +10,38 @@ export default function Header() {
       fixed z-50
       top-0 left-0 right-0
       h-[72px] w-full
-      md:top-0 md:left-0 md:right-auto md:bottom-0
-      md:h-screen md:w-[103px] md:flex-col
+      lg:top-0 lg:left-0 lg:right-auto lg:bottom-0
+      lg:h-screen lg:w-[103px] lg:flex-col
       flex items-center justify-between
       bg-[#373B53] dark:bg-[#1E2139]
-      md:rounded-r-[20px]
+      lg:rounded-r-[20px]
       transition-colors duration-300
     ">
       {/* Logo */}
-<div className="
-  relative overflow-hidden flex-shrink-0
-  w-[72px] h-[72px] md:w-[103px] md:h-[103px]
-  rounded-tr-[20px] rounded-br-[20px]
-  cursor-pointer
-">
-  <img
-    src={logo}
-    alt="Invoice app logo"
-    className="w-full h-full object-cover"
-  />
-</div>
+    <div className="
+      relative overflow-hidden flex-shrink-0
+      w-[72px] h-[72px] lg:w-[103px] lg:h-[103px]
+      rounded-tr-[20px] rounded-br-[20px]
+      cursor-pointer
+    ">
+    <img
+      src={logo}
+      alt="Invoice app logo"
+      className="w-full h-full object-cover"
+    />
+    </div>
 
       {/* Right side on mobile / bottom on desktop */}
       <div className="
-        flex items-center
-        md:flex-col md:items-center md:pb-6
-      ">
+  flex items-center
+  lg:flex-col lg:items-center lg:pb-6
+">
         {/* Theme toggle */}
         <button
           onClick={toggleTheme}
           aria-label="Toggle dark mode"
           className="
-            w-[72px] h-[72px] md:w-[103px] md:h-auto md:py-8
+            w-[72px] h-[72px] lg:w-[103px] lg:h-auto lg:py-8
             flex items-center justify-center
             hover:opacity-75 transition-opacity cursor-pointer
           "
@@ -72,17 +72,17 @@ export default function Header() {
         </button>
 
         {/* Divider */}
-        <div className="w-px h-[72px] bg-[#494E6E] md:w-full md:h-px" />
+        <div className="w-px h-[72px] bg-[#494E6E] lg:w-full lg:h-px" />
 
         {/* Avatar */}
         <button className="
-          w-[72px] h-[72px] md:w-[103px] md:h-auto md:py-6
+          w-[72px] h-[72px] lg:w-[103px] lg:h-auto lg:py-6
           flex items-center justify-center cursor-pointer
         ">
           <img
             src={avatar}
             alt="User avatar"
-            className="w-[32px] h-[32px] md:w-[40px] md:h-[40px] rounded-full object-cover"
+            className="w-[32px] h-[32px] lg:w-[40px] lg:h-[40px] rounded-full object-cover"
           />
         </button>
       </div>

@@ -37,7 +37,7 @@ export default function App() {
       ">
         <Header />
 
-        <div className="pt-18 md:pt-0 md:pl-25.75">
+        <div className="pt-[72px] lg:pt-0 lg:pl-[103px]">
           <Routes>
             <Route
               path="/"

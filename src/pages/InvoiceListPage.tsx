@@ -20,17 +20,17 @@ export default function InvoiceListPage({ onNewInvoice }: Props) {
       w-full max-w-182.5 lg:mx-auto
     ">
       {/* Header */}
-      <div className="flex items-center justify-between mb-10 md:mb-16">
+      <div className="flex items-center justify-between mb-8 md:mb-12">
         <div>
           <h1 className="
             font-bold tracking-[-1px]
-            text-[24px] leading-5.5
-            md:text-[36px] md:leading-8.25
+            text-[20px] leading-none
+            md:text-[32px] md:leading-8.25
             text-[#0C0E16] dark:text-white
           ">
             Invoices
           </h1>
-          <p className="text-[13px] text-[#888EB0] dark:text-[#DFE3FA] mt-1.5">
+          <p className="text-[12px] md:text-[14px] text-[#888EB0] dark:text-[#DFE3FA] mt-1">
             <span className="md:hidden">
               {count === 0 ? 'No invoices' : `${count} invoice${count !== 1 ? 's' : ''}`}
             </span>
@@ -53,7 +53,7 @@ export default function InvoiceListPage({ onNewInvoice }: Props) {
               whitespace-nowrap
             "
           >
-            <span className="w-8 h-8 bg-white rounded-full flex items-center justify-center shrink-0">
+            <span className="w-8 h-8 bg-white rounded-full flex items-center justify-center flex-shrink-0">
               <svg width="11" height="11" viewBox="0 0 11 11" fill="none">
                 <path d="M6.313 1.412v3.9h3.9v1.376h-3.9v3.9H4.937v-3.9h-3.9V5.312h3.9v-3.9h1.376z" fill="#7C5DFA"/>
               </svg>
@@ -67,7 +67,7 @@ export default function InvoiceListPage({ onNewInvoice }: Props) {
       {filteredInvoices.length === 0 ? (
         <EmptyState />
       ) : (
-        <div className="flex flex-col gap-4">
+        <div className="flex flex-col gap-[16px]">
           {filteredInvoices.map(invoice => (
             <InvoiceCard key={invoice.id} invoice={invoice} />
           ))}

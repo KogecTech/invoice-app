@@ -13,9 +13,9 @@ button, a, select, label[for], [role="button"] {
 }
 
 /* Thin scrollbar */
-::-webkit-scrollbar { width: 4px; }
-::-webkit-scrollbar-track { background: transparent; }
-::-webkit-scrollbar-thumb { background: #DFE3FA; border-radius: 2px; }
+::-webkit-scrollbar { width: 8px; }
+/* ::-webkit-scrollbar-track { background: transparent; } */
+/* ::-webkit-scrollbar-thumb { background: #DFE3FA; border-radius: 2px; } */
 .dark ::-webkit-scrollbar-thumb { background: #252945; }
 
 /* Remove number input spinners */
@@ -43,4 +43,7 @@ input[type="number"] { -moz-appearance: textfield; appearance: textfield; }
 }
 .dark ::-webkit-scrollbar-thumb {
   background: #7C5DFA;
-}
+
+/* Add a subtle shadow to the scrollbar thumb for better visibility */
+  box-shadow: 0 0 2px rgba(0, 0, 0, 0.2);
+}   
